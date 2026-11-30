@@ -77,7 +77,7 @@ void diLui(int tocDo) {
   digitalWrite(IN4, HIGH);
 }
 
-void xoayTrai(int tocDo) {
+void xoayPhai(int tocDo) {
   analogWrite(ENA, tocDo);
   analogWrite(ENB, tocDo);
   digitalWrite(IN1, HIGH);
@@ -86,7 +86,7 @@ void xoayTrai(int tocDo) {
   digitalWrite(IN4, LOW);
 }
 
-void xoayPhai(int tocDo) {
+void xoayTrai(int tocDo) {
   analogWrite(ENA, tocDo);
   analogWrite(ENB, tocDo);
   digitalWrite(IN1, LOW);
